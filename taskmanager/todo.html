@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1><i>TO DO</i></h1>
+      <h4>LIST</h4>
+      <form class="textbox" id="tb">
+        <input
+          id="usertext"
+          placeholder="Enter The Task.........................."
+          type="text"
+        /><textarea
+          id="inputdescription"
+          placeholder="Description..............."
+        ></textarea>
+        <button id="addbutton" type="submit">ADD</button>
+      </form>
+      <div id="notify">
+        <p id="alert"></p>
+      </div>
+      <div class="task" id="taskbox">
+        <!-- <li><p class="text" id="showtext"></p><div class="buttons"><button class="edit">Edit</button><button class="delete">Delete</button></div></li> -->
+        <!-- <li><p class="text">task 2</p><div class="buttons"><button class="edit">Edit</button><button class="delete">Delete</button></div></li>
+        <li><p class="text">task 3</p><div class="buttons"><button class="edit">Edit</button><button class="delete">Delete</button></div></li>
+        <li><p class="text">task 4</p><div class="buttons"><button class="edit">Edit</button><button class="delete">Delete</button></div></li> -->
+      </div>
+    </div>
+    <script src="todo.js"></script>
+  </body>
+</html>

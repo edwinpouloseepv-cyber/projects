@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="weather.css" />
+  </head>
+  <body>
+    <img src="pexels-alasdair-braxton-621739-10787937.jpg" id="bgimage"/>
+    <div class="box">
+      <div class="inputarea">
+      <input type="text" placeholder="Enter Your Region..........." id="value"/>
+      </div>
+      <div class="locationouter">
+        <div style="font-size: 40px;">🗺️</div>
+        <div class="location">
+          <h3 class="placedetails"><div id="place">Trivandrum</div><div>,</div><div id="place1">Kerala</div></h3>
+          <div id="time">10:30 am</div>
+        </div>
+      </div>
+      <div class="weather-info">
+        <div class="temprature"><div id="tempicon">☀️</div><div class="currenttemp"><div id="currenttemperature">30</div>&deg;C</div></div>
+        <div class="fl">
+          <h3 id="cloudstate">Partly Cloudy</h3>
+          <p class="feels">Feels like <div class="feels"><div id="feelslike">32</div>&deg;C</div></p>
+        </div>
+      </div>
+      <div class="weather-details"> 
+        <div class="weather-detail-box">
+          Wind
+          <p id="wind" class="w-details">10</p>
+          km/h
+        </div>
+        <div class="weather-detail-box">
+          Pressure
+          <p id="pressure" class="w-details">1013</p>
+          mb
+        </div>
+        <div class="weather-detail-box">
+          Humidity
+          <p id="humidity"  class="w-details">52</p>
+          %
+        </div>
+        <div class="weather-detail-box">
+          Visibility
+          <p id="visibility" class="w-details">11.27</p>
+          km
+        </div>
+        <div class="weather-detail-box">
+          Dew Point
+          <p id="dewpoint" class="w-details">19</p>
+          &deg;C
+        </div>
+        <div class="weather-detail-box">
+          UV Index
+          <p id="uv" class="w-details">1</p>
+        </div>
+      </div>
+      <div>
+        <h3>Forecast</h3>
+        <div class="forecast">
+          <div class="forecast-box">
+            <h4 id="1stdate">Today</h4>
+            <div class="forecast-indicator" id="1sticon">🌦️</div>
+            <div class="f-temp"><p id="1sttemp">24</p><p>&deg;C</p></div>
+          </div>
+          <div class="forecast-box">
+            <h4 id="2nddate">Mon</h4>
+            <div class="forecast-indicator" id="2ndicon">🌤️</div>
+            <div class="f-temp"><p id="2ndtemp">30</p><p>&deg;C</p></div>
+          </div>
+          <div class="forecast-box">
+            <h4 id="3rddate">Tue</h4>
+            <div class="forecast-indicator" id="3rdicon">⛅</div>
+            <div class="f-temp"><p id="3rdtemp">31</p><p>&deg;C</p></div>
+          </div>
+          <!-- <div class="forecast-box">
+            <h4>Wed</h4>
+            <div class="forecast-indicator">🌤️</div>
+            <p>32&deg;C</p>
+          </div>
+          <div class="forecast-box">
+            <h4>Thu</h4>
+            <div class="forecast-indicator">🌦️</div>
+            <p>33&deg;C</p>
+          </div>
+          <div class="forecast-box">
+            <h4>Fri</h4>
+            <div class="forecast-indicator">🌤️</div>
+            <p>34&deg;C</p>
+          </div>
+          <div class="forecast-box">
+            <h4>Sat</h4>
+            <div class="forecast-indicator">⛅</div>
+            <p>35&deg;C</p>
+          </div>
+          <div class="forecast-box">
+            <h4>Sun</h4>
+            <div class="forecast-indicator">🌤️</div>
+            <p>36&deg;C</p>
+          </div> -->
+        </div>
+        <div >
+          <h3>Hourly</h3>
+          <div class="hourly">
+            <div class="hourly-box">
+              <h4 id="6-hour" class="htd">6</h4>
+              <div class="hourly-indicator" id="6-icon">🌤️</div>
+              <div class="f-temp"><p id="6-temp">30</p><p>&deg;C</p></div>
+              <p id="6-status">Partly Cloudy</p>
+            </div>
+            <div class="hourly-box">
+              <h4 id="9-hour" class="htd">9</h4>
+              <div class="hourly-indicator" id="9-icon">🌤️</div>
+              <div class="f-temp"><p id="9-temp">29</p><p>&deg;C</p></div>
+              <p id="9-status">Partly Cloudy</p>
+            </div>
+            <div class="hourly-box">
+              <h4 id="12-hour" class="htd">12</h4>
+              <div class="hourly-indicator" id="12-icon">🌥️</div>
+              <div class="f-temp"><p id="12-temp">28</p><p>&deg;C</p></div>
+              <p id="12-status">Cloudy</p>
+            </div>
+            <div class="hourly-box">
+              <h4 id="15-hour" class="htd">15</h4>
+              <div class="hourly-indicator" id="15-icon">🌥️</div>
+              <div class="f-temp"><p id="15-temp">27</p><P>&deg;C</P></div>
+              <p id="15-status">Cloudy</p>
+            </div>
+            <div class="hourly-box">
+              <h4 id="18-hour" class="htd">18</h4>
+              <div class="hourly-indicator" id="18-icon">🌥️</div>
+              <div class="f-temp"><p id="18-temp">26</p><p>&deg;C</p></div>
+              <p id="18-status">Cloudy</p>
+            <!-- </div>
+            <div class="hourly-box">
+              <h4>5 AM</h4>
+              <div class="hourly-indicator">☁️</div>
+              <p>25&deg;C</p>
+              <p> Mostly Cloudy</p> -->
+            </div>
+          </div>
+          
+        </div>
+        
+      </div>
+      <script src="weather.js"></script>
+    </body>
+    </html>
+    

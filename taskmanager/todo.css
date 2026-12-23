@@ -1,0 +1,164 @@
+body {
+  background-color: rgb(206, 235, 237);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.box {
+  background-color: rgb(241, 245, 243);
+  border-radius: 10px;
+  width: 900px;
+  box-shadow: 2px 2px 50px gray;
+}
+.task {
+  background-color: rgb(120, 170, 214);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 900px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  gap: 20px;
+}
+li {
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: rgb(237, 238, 239);
+  list-style-type: none;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  white-space: nowrap;
+}
+li:hover {
+  cursor: pointer;
+}
+h1 {
+  font-size: 100px;
+  margin-top: 80px;
+  text-shadow: 10px 10px 20px black;
+}
+h1:hover {
+  cursor: default;
+}
+h4 {
+  margin-top: -70px;
+}
+h4:hover {
+  cursor: default;
+}
+.textbox {
+  padding: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 10px;
+  padding-bottom: 5px;
+  gap: 10px;
+}
+input {
+  border-radius: 5px;
+  width: 400px;
+  height: 35px;
+  border: 2px solid black;
+  font-size: 17px;
+}
+#addbutton {
+  font-size: larger;
+  height: 35px;
+  border-radius: 5px;
+  background-color: darkgreen;
+  color: white;
+  width: 408px;
+}
+#addbutton:hover {
+  background-color: rgba(0, 100, 0, 0.5);
+}
+#addbutton:disabled:hover {
+  cursor: not-allowed;
+}
+.buttons {
+  display: flex;
+  gap: 10px;
+  /* margin-right: 20px; */
+  margin-bottom: 20px;
+}
+.text {
+  /* margin-left: 30px; */
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* white-space: nowrap; */
+  overflow-wrap: break-word;
+  word-break: break-all;
+  /* border: 1px solid black; */
+  width: 450px;
+}
+/* .text:hover {
+  cursor: pointer;
+} */
+.edit {
+  background-color: blue;
+  border-radius: 5px;
+  color: white;
+}
+.edit:hover {
+  background-color: rgba(0, 0, 255, 0.5);
+}
+.delete {
+  background-color: red;
+  border-radius: 5px;
+  color: white;
+}
+.delete:hover {
+  background-color: rgba(255, 0, 0, 0.5);
+}
+#alert {
+  background-color: rgb(201, 31, 15);
+  color: white;
+  margin-left: 300px;
+  margin-right: 300px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#notify {
+  height: 50px;
+  margin-bottom: 30px;
+  margin-top: -15px;
+}
+/* .text.open {
+  white-space: normal;
+} */
+.open {
+  white-space: normal;
+}
+#inputdescription {
+  border-radius: 5px;
+  border: 2px solid black;
+  width: 400px;
+  height: 100px;
+  font-size: 15px;
+}
+
+/* #descrip {
+  width: 350px;
+} */
+.text1 {
+  font-size: larger;
+  font-weight: 550;
+  text-align: center;
+  margin-bottom: 1px;
+  text-decoration: underline;
+}
+.text2 {
+  /* text-align: center; */
+  margin-top: 5px;
+}
